@@ -63,6 +63,32 @@ const STATUS_META = {
   encerrado: { label: "Expediente encerrado", color: C.steel },
 };
 
+function normalizeEmployees(value: unknown): Employee[] {
+  const receivedEmployees = Array.isArray(value)
+    ? value.filter((employee): employee is Employee => Boolean(employee?.id && employee?.name))
+    : [];
+  const receivedById = new Map(receivedEmployees.map((employee) => [employee.id, employee]));
+  const defaultIds = new Set(DEFAULT_EMPLOYEES.map((employee) => employee.id));
+
+  const defaultEmployees = DEFAULT_EMPLOYEES.map((employee) => {
+    const receivedEmployee = receivedById.get(employee.id);
+    return {
+      ...employee,
+      ...receivedEmployee,
+      emoji: receivedEmployee?.emoji?.trim() || employee.emoji,
+    };
+  });
+
+  const customEmployees = receivedEmployees
+    .filter((employee) => !defaultIds.has(employee.id))
+    .map((employee) => ({
+      ...employee,
+      emoji: employee.emoji?.trim() || "👤",
+    }));
+
+  return [...defaultEmployees, ...customEmployees];
+}
+
 /* ---------------------------------------------------------
 SMALL PRIMITIVE HELPERS
 --------------------------------------------------------- */
@@ -118,7 +144,7 @@ export default function App() {
   const [searchEmployeeQuery, setSearchEmployeeQuery] = useState("");
 
   // DB Sync states
-  const [employees, setEmployees] = useState<Employee[]>([]);
+  const [employees, setEmployees] = useState<Employee[]>(() => normalizeEmployees(DEFAULT_EMPLOYEES));
   const [punches, setPunches] = useState<Punch[]>([]);
   const [settings, setSettings] = useState<SettingsType | null>(null);
   const [announcements, setAnnouncements] = useState<Announcement[]>([]);
@@ -202,7 +228,7 @@ export default function App() {
       const res = await fetch("/api/state");
       if (res.ok) {
         const data: any = await res.json();
-        setEmployees(data.employees);
+        setEmployees(normalizeEmployees(data.employees));
         setPunches(data.punches);
         setSettings(data.settings);
         setAnnouncements(data.announcements);
