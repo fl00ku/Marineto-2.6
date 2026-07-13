@@ -1,0 +1,512 @@
+{
+  "employees": [
+    {
+      "id": "e1",
+      "emoji": "🧢",
+      "name": "Khauan Araújo dos Santos",
+      "birthdayMonth": 1,
+      "birthdayDay": 5,
+      "birthdayYear": 2004,
+      "department": "vendas"
+    },
+    {
+      "id": "e2",
+      "emoji": "🦒",
+      "name": "Giulia Marine Capaldi",
+      "birthdayMonth": 2,
+      "birthdayDay": 25,
+      "birthdayYear": 2004,
+      "department": "vendas"
+    },
+    {
+      "id": "e3",
+      "emoji": "🏃‍♂️",
+      "name": "Samuel Hermano Souza",
+      "birthdayMonth": 3,
+      "birthdayDay": 5,
+      "birthdayYear": 2008,
+      "department": "embalagem"
+    },
+    {
+      "id": "e4",
+      "emoji": "🪐",
+      "name": "Maria Eduarda",
+      "birthdayMonth": 3,
+      "birthdayDay": 21,
+      "birthdayYear": 2010,
+      "department": "embalagem"
+    },
+    {
+      "id": "e5",
+      "emoji": "😎",
+      "name": "Denner Alves Cale",
+      "birthdayMonth": 4,
+      "birthdayDay": 1,
+      "birthdayYear": 2009,
+      "department": "vendas"
+    },
+    {
+      "id": "e6",
+      "emoji": "📷",
+      "name": "Isabelly Rocha",
+      "birthdayMonth": 4,
+      "birthdayDay": 4,
+      "birthdayYear": 2008,
+      "department": "vendas"
+    },
+    {
+      "id": "e7",
+      "emoji": "🌐",
+      "name": "Alexandre Luiz dos Santos Filho",
+      "birthdayMonth": 4,
+      "birthdayDay": 16,
+      "birthdayYear": 2006,
+      "department": "pegada"
+    },
+    {
+      "id": "e8",
+      "emoji": "👔",
+      "name": "Matheus Lima",
+      "birthdayMonth": 4,
+      "birthdayDay": 24,
+      "birthdayYear": 2008,
+      "department": "vendas"
+    },
+    {
+      "id": "e9",
+      "emoji": "🛎️",
+      "name": "Gabriel Pereira dos Santos Américo",
+      "birthdayMonth": 4,
+      "birthdayDay": 25,
+      "birthdayYear": 2008,
+      "department": "vendas"
+    },
+    {
+      "id": "e10",
+      "emoji": "🐼",
+      "name": "Giovanna Emilly Costa",
+      "birthdayMonth": 5,
+      "birthdayDay": 5,
+      "birthdayYear": 2009,
+      "department": "embalagem"
+    },
+    {
+      "id": "e11",
+      "emoji": "🦈",
+      "name": "Luiz Henrique Alves Dos Anjos",
+      "birthdayMonth": 5,
+      "birthdayDay": 25,
+      "birthdayYear": 2005,
+      "department": "pegada"
+    },
+    {
+      "id": "e12",
+      "emoji": "🦚",
+      "name": "Guilherme Santos Silva",
+      "birthdayMonth": 5,
+      "birthdayDay": 26,
+      "birthdayYear": 2004,
+      "department": "pegada"
+    },
+    {
+      "id": "e13",
+      "emoji": "🪻",
+      "name": "Lara Chrissie de Paula Cardoso",
+      "birthdayMonth": 6,
+      "birthdayDay": 12,
+      "birthdayYear": 2007,
+      "department": "embalagem"
+    },
+    {
+      "id": "e14",
+      "emoji": "🐣",
+      "name": "Stephany Silva Godinho",
+      "birthdayMonth": 6,
+      "birthdayDay": 14,
+      "birthdayYear": 2004,
+      "department": "embalagem"
+    },
+    {
+      "id": "e15",
+      "emoji": "⚡",
+      "name": "Arthur Scherer Lima",
+      "birthdayMonth": 7,
+      "birthdayDay": 8,
+      "birthdayYear": 2005,
+      "department": "embalagem"
+    },
+    {
+      "id": "e16",
+      "emoji": "🥊",
+      "name": "Vinicius de Azevedo Pereira",
+      "birthdayMonth": 7,
+      "birthdayDay": 30,
+      "birthdayYear": 2005,
+      "department": "pegada"
+    },
+    {
+      "id": "e17",
+      "emoji": "✌🏻",
+      "name": "Patricia C. Marine Araújo",
+      "birthdayMonth": 9,
+      "birthdayDay": 3,
+      "birthdayYear": 1984,
+      "department": "vendas"
+    },
+    {
+      "id": "e18",
+      "emoji": "🌺",
+      "name": "Karen de Moura Alves",
+      "birthdayMonth": 9,
+      "birthdayDay": 5,
+      "birthdayYear": 2005,
+      "department": "vendas"
+    },
+    {
+      "id": "e19",
+      "emoji": "🧞‍♂️",
+      "name": "Deyvid Ítalo Guilherme da Silva",
+      "birthdayMonth": 9,
+      "birthdayDay": 15,
+      "birthdayYear": 2008,
+      "department": "embalagem"
+    },
+    {
+      "id": "e20",
+      "emoji": "🐅",
+      "name": "Kaue Castro de Farias",
+      "birthdayMonth": 9,
+      "birthdayDay": 30,
+      "birthdayYear": 2005,
+      "department": "vendas"
+    },
+    {
+      "id": "e21",
+      "emoji": "🦧",
+      "name": "Vinícius Hermano Souza",
+      "birthdayMonth": 10,
+      "birthdayDay": 3,
+      "birthdayYear": 2006,
+      "department": "pegada"
+    },
+    {
+      "id": "e22",
+      "emoji": "🐙",
+      "name": "Julia Adrielly Alves Tassi",
+      "birthdayMonth": 11,
+      "birthdayDay": 22,
+      "birthdayYear": 2009,
+      "department": "vendas"
+    },
+    {
+      "id": "e23",
+      "emoji": "🐶",
+      "name": "Giovana Iris Lessa da Silva Santos",
+      "birthdayMonth": 11,
+      "birthdayDay": 27,
+      "birthdayYear": 2009,
+      "department": "embalagem"
+    },
+    {
+      "id": "e24",
+      "emoji": "🪼",
+      "name": "Isabelly Vitória de Santana Silva",
+      "birthdayMonth": 12,
+      "birthdayDay": 4,
+      "birthdayYear": 2007,
+      "department": "embalagem"
+    },
+    {
+      "id": "e25",
+      "emoji": "🦐",
+      "name": "Matheus Santos Albuquerque",
+      "birthdayMonth": 12,
+      "birthdayDay": 6,
+      "birthdayYear": 2007,
+      "department": "vendas"
+    },
+    {
+      "id": "e26",
+      "emoji": "🕷️",
+      "name": "Murilo da Silva Aguiar",
+      "birthdayMonth": 12,
+      "birthdayDay": 9,
+      "birthdayYear": 2005,
+      "department": "pegada"
+    },
+    {
+      "id": "e27",
+      "emoji": "🎲",
+      "name": "Jefferson Aparecido da Silva Junior",
+      "birthdayMonth": 12,
+      "birthdayDay": 27,
+      "birthdayYear": 2007,
+      "department": "pegada"
+    }
+  ],
+  "punches": [],
+  "settings": {
+    "defaultStandardMinutes": 360,
+    "defaultStartTime": "08:00",
+    "overrides": {}
+  },
+  "announcements": [],
+  "tasks": [
+    {
+      "id": "t1",
+      "text": "Vendas do Dia",
+      "category": "vendas",
+      "completed": false,
+      "createdAt": "2026-07-13T10:51:57.013Z"
+    },
+    {
+      "id": "t2",
+      "text": "Pegadas do Dia",
+      "category": "pegadas",
+      "completed": false,
+      "createdAt": "2026-07-13T10:51:57.013Z"
+    },
+    {
+      "id": "t3",
+      "text": "Flex",
+      "category": "flex",
+      "completed": false,
+      "createdAt": "2026-07-13T10:51:57.013Z"
+    },
+    {
+      "id": "t4",
+      "text": "Entrega Direta",
+      "category": "entrega",
+      "completed": false,
+      "createdAt": "2026-07-13T10:51:57.013Z"
+    },
+    {
+      "id": "t5",
+      "text": "Shopee",
+      "category": "shopee",
+      "completed": false,
+      "createdAt": "2026-07-13T10:51:57.013Z"
+    },
+    {
+      "id": "t6",
+      "text": "Normal",
+      "category": "normal",
+      "completed": false,
+      "createdAt": "2026-07-13T10:51:57.013Z"
+    },
+    {
+      "id": "t7",
+      "text": "Brlentes",
+      "category": "brlentes",
+      "completed": false,
+      "createdAt": "2026-07-13T10:51:57.013Z"
+    }
+  ],
+  "chatMessages": [
+    {
+      "id": "msgrvz4",
+      "employeeId": "e27",
+      "name": "Jefferson Aparecido da Silva Junior",
+      "emoji": "🎲",
+      "text": "oii",
+      "isSystem": false,
+      "createdAt": "2026-07-13T10:50:37.898Z",
+      "channelId": "sala22"
+    }
+  ],
+  "departmentRanks": [
+    {
+      "id": "r1",
+      "name": "Vendas",
+      "score": 1200,
+      "description": "Pontuação em vendas, atendimento e metas de caixa."
+    },
+    {
+      "id": "r2",
+      "name": "Embalagem",
+      "score": 950,
+      "description": "Desempenho em empacotamento, rapidez e zero reclamações."
+    },
+    {
+      "id": "r3",
+      "name": "Pegada",
+      "score": 1100,
+      "description": "Pontos de coleta, movimentação de mercadorias e estocagem rápida."
+    }
+  ],
+  "brainFacts": [],
+  "companyRankings": {
+    "vendasNormais": [
+      {
+        "id": "vn1",
+        "name": "Khauan",
+        "score": "72 Vendas"
+      },
+      {
+        "id": "vn2",
+        "name": "Scherer",
+        "score": "72 Vendas"
+      },
+      {
+        "id": "vn3",
+        "name": "Henrique",
+        "score": "69 Vendas / 64 Vendas"
+      },
+      {
+        "id": "vn4",
+        "name": "Vinicius",
+        "score": "64 Vendas"
+      },
+      {
+        "id": "vn5",
+        "name": "Greg",
+        "score": "63 Vendas"
+      },
+      {
+        "id": "vn6",
+        "name": "Kauê",
+        "score": "60 Vendas / 40 Vendas"
+      },
+      {
+        "id": "vn7",
+        "name": "Diego",
+        "score": "60 Vendas"
+      },
+      {
+        "id": "vn8",
+        "name": "Karen",
+        "score": "54 Vendas / 52 Vendas"
+      }
+    ],
+    "vendasFlex": [
+      {
+        "id": "vf1",
+        "name": "Silvia",
+        "score": "77 Vendas / 68 Vendas"
+      },
+      {
+        "id": "vf2",
+        "name": "Khauan",
+        "score": "70 Vendas"
+      },
+      {
+        "id": "vf3",
+        "name": "Guilherme",
+        "score": "64 Vendas"
+      },
+      {
+        "id": "vf4",
+        "name": "Henrique",
+        "score": "45 Vendas"
+      }
+    ],
+    "embalagem": [
+      {
+        "id": "em1",
+        "name": "Karen",
+        "score": "28,5s / 21,84s"
+      },
+      {
+        "id": "em2",
+        "name": "Lara",
+        "score": "33s"
+      },
+      {
+        "id": "em3",
+        "name": "Bia",
+        "score": "33,76s"
+      },
+      {
+        "id": "em4",
+        "name": "Julia",
+        "score": "39s"
+      },
+      {
+        "id": "em5",
+        "name": "Íris",
+        "score": "45s"
+      },
+      {
+        "id": "em6",
+        "name": "Denner",
+        "score": "61,2s / 72s"
+      }
+    ],
+    "pegada": [
+      {
+        "id": "pe1",
+        "name": "Karen",
+        "score": "29,22s"
+      },
+      {
+        "id": "pe2",
+        "name": "Bia",
+        "score": "34,5s / 54s"
+      },
+      {
+        "id": "pe3",
+        "name": "Lara",
+        "score": "39s / 50s"
+      },
+      {
+        "id": "pe4",
+        "name": "Murilo",
+        "score": "42s / 53,33s"
+      },
+      {
+        "id": "pe5",
+        "name": "Gabriel",
+        "score": "47,54s / 48s"
+      },
+      {
+        "id": "pe6",
+        "name": "Alexandre",
+        "score": "51,6s / 53,47s"
+      },
+      {
+        "id": "pe7",
+        "name": "Julia",
+        "score": "54,54s / 60s"
+      },
+      {
+        "id": "pe8",
+        "name": "Íris",
+        "score": "61,71s"
+      },
+      {
+        "id": "pe9",
+        "name": "Giovanna",
+        "score": "57,27s / 62,72s"
+      },
+      {
+        "id": "pe10",
+        "name": "Isabelly",
+        "score": "48,26s / 63,42s"
+      },
+      {
+        "id": "pe11",
+        "name": "Ivy",
+        "score": "62,72s / 66,81s"
+      },
+      {
+        "id": "pe12",
+        "name": "Vina",
+        "score": "67,2s"
+      },
+      {
+        "id": "pe13",
+        "name": "Deyvid",
+        "score": "90s"
+      }
+    ],
+    "caixinhas": [
+      {
+        "id": "cx1",
+        "name": "Giovanna",
+        "score": "17 Caixinhas"
+      }
+    ]
+  },
+  "provocations": [],
+  "rankNotifications": []
+}

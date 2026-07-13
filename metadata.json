@@ -1,0 +1,6 @@
+{
+  "name": "Ponto Marine Shop",
+  "description": "Sistema de ponto inteligente da Marine Shop com assistente de voz Marineto IA, quadro de avisos, ranking operacional e chat com envio de PDFs.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
