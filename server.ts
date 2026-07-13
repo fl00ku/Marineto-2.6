@@ -55,10 +55,22 @@ function loadDB(): DBState {
     };
   }
 
-  // Ensure database has correct and updated default employees list (e1 to e27) and merges custom ones
+  // Ensure database has the default employee list while preserving saved profile customizations
   const defaultIds = new Set(DEFAULT_EMPLOYEES.map(emp => emp.id));
-  const customEmployees = (db.employees || []).filter(emp => !defaultIds.has(emp.id));
-  db.employees = [...DEFAULT_EMPLOYEES, ...customEmployees];
+  const savedEmployees = db.employees || [];
+  const savedEmployeesById = new Map(savedEmployees.map(emp => [emp.id, emp]));
+  const defaultEmployees = DEFAULT_EMPLOYEES.map(defaultEmployee => {
+    const savedEmployee = savedEmployeesById.get(defaultEmployee.id);
+    return {
+      ...defaultEmployee,
+      ...savedEmployee,
+      emoji: savedEmployee?.emoji?.trim() || defaultEmployee.emoji,
+    };
+  });
+  const customEmployees = savedEmployees
+    .filter(emp => !defaultIds.has(emp.id))
+    .map(emp => ({ ...emp, emoji: emp.emoji?.trim() || "👤" }));
+  db.employees = [...defaultEmployees, ...customEmployees];
 
   // Overwrite tasks to match the new requested daily tasks list
   db.tasks = DEFAULT_TASKS;
